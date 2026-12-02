@@ -1,1 +1,144 @@
 
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الرافدين ماركتس | AL-RAFIDAIN MARKETS</title>
+<style>
+*{box-sizing:border-box}
+body{
+ margin:0;
+ font-family:Arial,sans-serif;
+ background:#080a0f;
+ color:#fff;
+}
+header{
+ background:#10141d;
+ padding:20px;
+ display:flex;
+ justify-content:space-between;
+ align-items:center;
+ border-bottom:1px solid #bd963d;
+}
+.logo{color:#d6ad52;font-size:21px;font-weight:bold}
+button{
+ background:#c49a42;color:#080a0f;
+ border:0;padding:12px 18px;
+ border-radius:7px;font-weight:bold;
+ cursor:pointer;
+}
+.hero{
+ text-align:center;padding:65px 20px;
+ background:linear-gradient(145deg,#171c29,#080a0f);
+}
+h1{color:#d6ad52;font-size:32px}
+.hero p{color:#c5c5c5;line-height:1.9}
+section{padding:25px 18px}
+.card{
+ background:#121722;
+ border:1px solid #343b49;
+ border-radius:12px;
+ padding:22px;margin:15px 0;
+}
+.card h2{color:#d6ad52}
+input{
+ width:100%;padding:13px;margin:8px 0;
+ background:#080a0f;color:white;
+ border:1px solid #555;border-radius:7px;
+}
+footer{
+ text-align:center;padding:25px;
+ color:#999;border-top:1px solid #333;
+}
+.en{display:none}
+</style>
+</head>
+<body>
+
+<header>
+ <div class="logo">AL-RAFIDAIN MARKETS</div>
+ <button onclick="changeLang()">English / عربي</button>
+</header>
+
+<div class="hero">
+ <div class="ar">
+  <h1>الرافدين ماركتس</h1>
+  <h3>بوابتك إلى عالم الأسواق المالية</h3>
+  <p>منصة تجريبية للتعريف بخدمات التداول والأسواق المالية.</p>
+  <button onclick="document.getElementById('account').scrollIntoView()">إنشاء حساب تجريبي</button>
+ </div>
+ <div class="en">
+  <h1>AL-RAFIDAIN MARKETS</h1>
+  <h3>Your Gateway to Financial Markets</h3>
+  <p>A demo website for financial market services.</p>
+  <button onclick="document.getElementById('account').scrollIntoView()">Create Demo Account</button>
+ </div>
+</div>
+
+<section id="account">
+ <div class="card ar">
+  <h2>تسجيل حساب تجريبي</h2>
+  <input placeholder="الاسم الكامل">
+  <input type="email" placeholder="البريد الإلكتروني">
+  <input type="password" placeholder="كلمة المرور">
+  <button onclick="alert('هذه واجهة تجريبية فقط، لم يتم إنشاء حساب حقيقي.')">إنشاء حساب</button>
+ </div>
+ <div class="card en">
+  <h2>Demo Registration</h2>
+  <input placeholder="Full Name">
+  <input type="email" placeholder="Email Address">
+  <input type="password" placeholder="Password">
+  <button onclick="alert('Demo interface only. No real account was created.')">Register</button>
+ </div>
+</section>
+
+<section>
+ <div class="card ar">
+  <h2>الأسواق المالية</h2>
+  <p>الذهب XAUUSD</p>
+  <p>الفوركس Forex</p>
+  <p>المؤشرات Indices</p>
+  <p>العملات الرقمية Crypto</p>
+ </div>
+ <div class="card en">
+  <h2>Financial Markets</h2>
+  <p>Gold XAUUSD</p>
+  <p>Forex</p>
+  <p>Indices</p>
+  <p>Cryptocurrency</p>
+ </div>
+</section>
+
+<section>
+ <div class="card ar">
+  <h2>منصة MetaTrader 5</h2>
+  <p>يمكنك زيارة الموقع الرسمي لمنصة MT5.</p>
+  <button onclick="window.open('https://www.metatrader5.com/','_blank')">فتح MT5</button>
+ </div>
+ <div class="card en">
+  <h2>MetaTrader 5 Platform</h2>
+  <p>Visit the official MetaTrader 5 website.</p>
+  <button onclick="window.open('https://www.metatrader5.com/','_blank')">Open MT5</button>
+ </div>
+</section>
+
+<footer>
+ <p>© 2026 AL-RAFIDAIN MARKETS</p>
+ <p>موقع تجريبي غير مخصص لتنفيذ التداول الحقيقي أو استقبال الإيداعات.</p>
+</footer>
+
+<script>
+function changeLang(){
+ let arabic=document.querySelectorAll('.ar');
+ let english=document.querySelectorAll('.en');
+ let showEnglish=english[0].style.display!=='block';
+ arabic.forEach(x=>x.style.display=showEnglish?'none':'block');
+ english.forEach(x=>x.style.display=showEnglish?'block':'none');
+ document.documentElement.dir=showEnglish?'ltr':'rtl';
+ document.documentElement.lang=showEnglish?'en':'ar';
+}
+</script>
+</body>
+</html>
